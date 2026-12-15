@@ -6,7 +6,7 @@ public class inputManager : MonoBehaviour
     private Vector3 velocity = Vector3.zero;
 
     [Header("Camera")]
-    public Transform cam;
+    public Transform cameraRoot;
     private float xRot;
     public float minPitch = -20f, maxPitch = 60f;
 
@@ -56,7 +56,7 @@ public class inputManager : MonoBehaviour
         transform.Rotate(Vector3.up, Input.GetAxis("Mouse X") * rotateSpeed);
 
         xRot = Mathf.Clamp(xRot - Input.GetAxis("Mouse Y") * rotateSpeed, minPitch, maxPitch);
-        cam.localRotation = Quaternion.Euler(xRot, 0, 0);
+        cameraRoot.localRotation = Quaternion.Euler(xRot, 0, 0);
     }
 
     private void OnControllerColliderHit (ControllerColliderHit hit)
