@@ -5,18 +5,20 @@ public class inputManager : MonoBehaviour
     private CharacterController controller;
     private Vector3 velocity = Vector3.zero;
 
+    [Header("Camera")]
     public Transform cam;
     private float xRot;
     public float minPitch = -20f, maxPitch = 60f;
 
+    [Header("Movement")]
     public float speed = 10f;
     public float rotateSpeed = 1f;
     public float gravity = -9.8f;
     public Transform groundCheck;
     public float checkRadius = 0.2f; 
+    public float jumpHeight= 3f;
     public bool isGround;
     public LayerMask layerMask;
-    public float jumpHeight= 3f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,10 +28,10 @@ public class inputManager : MonoBehaviour
 
     void Update()
     {
-        MoveLikeWow();
+        Movement();
     }
 
-    private void MoveLikeWow()
+    private void Movement()
     {
         isGround = Physics.CheckSphere(groundCheck.position, checkRadius, layerMask);
         if (isGround && velocity.y < 0)
