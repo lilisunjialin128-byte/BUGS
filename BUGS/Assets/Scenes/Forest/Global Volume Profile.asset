@@ -15,16 +15,16 @@ MonoBehaviour:
   active: 1
   color:
     m_OverrideState: 1
-    m_Value: {r: 0.053696435, g: 0.19607843, b: 0.05862893, a: 1}
+    m_Value: {r: 0.054901958, g: 0.19607843, b: 0.19607843, a: 1}
   center:
     m_OverrideState: 1
     m_Value: {x: 0.5, y: 0.5}
   intensity:
     m_OverrideState: 1
-    m_Value: 0.331
+    m_Value: 0.38
   smoothness:
     m_OverrideState: 1
-    m_Value: 0.72
+    m_Value: 0.879
   rounded:
     m_OverrideState: 1
     m_Value: 0
@@ -46,16 +46,16 @@ MonoBehaviour:
     m_Value: 0
   contrast:
     m_OverrideState: 1
-    m_Value: 29.35
+    m_Value: 14
   colorFilter:
     m_OverrideState: 1
-    m_Value: {r: 1, g: 1, b: 1, a: 1}
+    m_Value: {r: 0.93587387, g: 1, b: 0.7688679, a: 1}
   hueShift:
     m_OverrideState: 1
     m_Value: 0
   saturation:
     m_OverrideState: 1
-    m_Value: 5
+    m_Value: 0
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -71,7 +71,6 @@ MonoBehaviour:
   components:
   - {fileID: -6482881655159403755}
   - {fileID: 463720339506665907}
-  - {fileID: 4832115593220144385}
   - {fileID: -3241297829591166018}
   - {fileID: 4613633614610806758}
 --- !u!114 &463720339506665907
@@ -92,19 +91,19 @@ MonoBehaviour:
     m_Value: 1
   threshold:
     m_OverrideState: 1
-    m_Value: 0.32
+    m_Value: 0.35
   intensity:
     m_OverrideState: 1
-    m_Value: 2.1
+    m_Value: 4.75
   scatter:
     m_OverrideState: 1
-    m_Value: 0.86
+    m_Value: 0.599
   clamp:
     m_OverrideState: 0
     m_Value: 65472
   tint:
     m_OverrideState: 1
-    m_Value: {r: 1, g: 0.7225157, b: 0.09748411, a: 1}
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
   highQualityFiltering:
     m_OverrideState: 1
     m_Value: 1
@@ -139,41 +138,7 @@ MonoBehaviour:
   active: 1
   temperature:
     m_OverrideState: 1
-    m_Value: -27
+    m_Value: -32
   tint:
     m_OverrideState: 1
-    m_Value: 39
---- !u!114 &4832115593220144385
-MonoBehaviour:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 558a8e2b6826cf840aae193990ba9f2e, type: 3}
-  m_Name: ShadowsMidtonesHighlights
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.ShadowsMidtonesHighlights
-  active: 1
-  shadows:
-    m_OverrideState: 1
-    m_Value: {x: 1, y: 0.92662334, z: 0.8723369, w: 0}
-  midtones:
-    m_OverrideState: 1
-    m_Value: {x: 0.5856994, y: 0.63963574, z: 1, w: 0}
-  highlights:
-    m_OverrideState: 1
-    m_Value: {x: 0.98468715, y: 1, z: 0.9762218, w: 0}
-  shadowsStart:
-    m_OverrideState: 1
-    m_Value: 0.1
-  shadowsEnd:
-    m_OverrideState: 1
-    m_Value: 1.2
-  highlightsStart:
-    m_OverrideState: 1
-    m_Value: 0
-  highlightsEnd:
-    m_OverrideState: 1
-    m_Value: 2.48
+    m_Value: 25
