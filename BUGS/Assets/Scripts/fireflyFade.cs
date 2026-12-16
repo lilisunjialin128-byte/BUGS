@@ -4,13 +4,12 @@ using UnityEngine;
 
 public class FireflyFade : MonoBehaviour
 {
+    private Transform player;
     public float fadeIn = 2.5f, fadeOut = 1.5f;
     private Light lamp;
     private Material glow;
     private Collider trigger;
-    private CharacterController player;
     private float intensity, alpha, k;
-
     public bool Done { get; private set; }
 
     void Awake()
@@ -21,7 +20,7 @@ public class FireflyFade : MonoBehaviour
         intensity = lamp ? lamp.intensity : 0;
         alpha = glow ? glow.color.a : 0;
         trigger = GetComponentsInChildren<Collider>().FirstOrDefault(c => c.isTrigger);
-        player = FindFirstObjectByType<CharacterController>();
+        player = GameObject.FindWithTag("Player").transform;
     }
 
     void OnEnable() { k = 0; Set(); StartCoroutine(Fade(1)); }
@@ -29,7 +28,7 @@ public class FireflyFade : MonoBehaviour
     void Update()
     {
         if (k < 1 || Done || !trigger) return;
-        var p = player.bounds.center;
+        var p = player.position + Vector3.up;
         if (trigger.ClosestPoint(p) == p) Hide();
     }
 

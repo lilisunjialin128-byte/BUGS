@@ -744,9 +744,9 @@
     "m_ShaderOutputName": "Emission",
     "m_StageCapability": 2,
     "m_Value": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0
+        "x": 0.0049019609577953819,
+        "y": 0.037254903465509418,
+        "z": 0.037254903465509418
     },
     "m_DefaultValue": {
         "x": 0.0,
@@ -3379,7 +3379,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "Metallic",
     "m_StageCapability": 2,
-    "m_Value": 0.0,
+    "m_Value": 0.699999988079071,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -3395,7 +3395,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "Smoothness",
     "m_StageCapability": 2,
-    "m_Value": 0.0,
+    "m_Value": 16.84000015258789,
     "m_DefaultValue": 0.5,
     "m_Labels": [],
     "m_LiteralMode": false
